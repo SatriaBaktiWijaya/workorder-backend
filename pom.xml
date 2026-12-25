@@ -16,6 +16,8 @@
 
     <properties>
         <java.version>21</java.version>
+        <start-class>com.alexander.workorder.WorkOrderBackendApplication</start-class>
+        <exec.mainClass>com.alexander.workorder.WorkOrderBackendApplication</exec.mainClass>
     </properties>
 
     <dependencies>
